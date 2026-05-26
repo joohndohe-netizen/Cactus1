@@ -1,0 +1,350 @@
+[gd_scene format=3 uid="uid://lcg3wkp8auar"]
+
+[ext_resource type="Texture2D" uid="uid://bexlstc6rb2p" path="res://PNG/liquidWaterMid.png" id="1_1xbxr"]
+[ext_resource type="PackedScene" uid="uid://cli68lq7eb2v4" path="res://character_body_2d.tscn" id="2_08otm"]
+[ext_resource type="Texture2D" uid="uid://dikm845edqajb" path="res://PNG/grass.png" id="3_uru7j"]
+[ext_resource type="PackedScene" uid="uid://buc54duqs8cbh" path="res://node_dirt.tscn" id="4_twwgh"]
+[ext_resource type="Texture2D" uid="uid://y1fwwm73gwss" path="res://PNG/dirtHalf.png" id="5_yfi2v"]
+[ext_resource type="Texture2D" uid="uid://by6kym3duilaw" path="res://PNG/dirtSlopeTopRight.png" id="6_hi8qw"]
+[ext_resource type="Texture2D" uid="uid://dafkg4tk22di" path="res://PNG/mudHalf.png" id="7_wtc2d"]
+[ext_resource type="Texture2D" uid="uid://ciypacqkdaor" path="res://PNG/grassHalf.png" id="8_7gfgd"]
+[ext_resource type="Texture2D" uid="uid://dkkohfhk7etkg" path="res://PNG/cactus.png" id="9_pxbgr"]
+[ext_resource type="Texture2D" uid="uid://c34fiqgju818y" path="res://PNG/Arrow_png_image.png" id="10_jhy6c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wtcfe"]
+size = Vector2(2005, 37)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_epypp"]
+a = Vector2(-576, 300)
+b = Vector2(-580, -902)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_0hol4"]
+a = Vector2(557, 87)
+b = Vector2(556, -1162)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_q6r6c"]
+a = Vector2(-1014, -317)
+b = Vector2(1070, -316)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_rj586"]
+a = Vector2(-957, 299)
+b = Vector2(-854, 170)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_4d7sh"]
+a = Vector2(-919, 189)
+b = Vector2(-919, 317)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_q6r6c"]
+radius = 18.0
+height = 64.0
+
+[node name="game" type="Node2D" unique_id=1721686970]
+
+[node name="THE SKY" type="Sprite2D" parent="." unique_id=2142446454]
+z_index = -2
+position = Vector2(18.999952, 32.000088)
+scale = Vector2(34.542862, 18.057142)
+texture = ExtResource("1_1xbxr")
+
+[node name="player" parent="." unique_id=1197387547 instance=ExtResource("2_08otm")]
+z_index = 1
+position = Vector2(-57, 296)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1837228923]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1823255157]
+position = Vector2(7.5, 313)
+shape = SubResource("RectangleShape2D_wtcfe")
+
+[node name="Grass" type="Sprite2D" parent="StaticBody2D/CollisionShape2D" unique_id=1172611107]
+position = Vector2(-96.99995, -12.999998)
+scale = Vector2(40.74286, 0.3904763)
+texture = ExtResource("3_uru7j")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1690488490]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=992339304]
+position = Vector2(-423, 18)
+shape = SubResource("SegmentShape2D_epypp")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=1959405074]
+position = Vector2(22, 208)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=862718677]
+position = Vector2(426, 25)
+shape = SubResource("SegmentShape2D_0hol4")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=1164675875]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=1354444511]
+position = Vector2(2, -562)
+shape = SubResource("SegmentShape2D_q6r6c")
+
+[node name="dirt 12" parent="." unique_id=705246620 instance=ExtResource("4_twwgh")]
+position = Vector2(241, 148)
+
+[node name="dirt 11" parent="." unique_id=1630879471 instance=ExtResource("4_twwgh")]
+position = Vector2(-2.0000076, -149)
+scale = Vector2(0.40000045, 1)
+
+[node name="dirt 10" parent="." unique_id=96847805 instance=ExtResource("4_twwgh")]
+position = Vector2(430, 104)
+
+[node name="dirt 8" parent="." unique_id=1559166264 instance=ExtResource("4_twwgh")]
+position = Vector2(324, -169)
+
+[node name="dirt 7" parent="." unique_id=2025109129 instance=ExtResource("4_twwgh")]
+position = Vector2(286, -169)
+
+[node name="dirt 6" parent="." unique_id=2026875618 instance=ExtResource("4_twwgh")]
+position = Vector2(-300, -112.99999)
+scale = Vector2(0.49036506, 1.0600548)
+
+[node name="dirt 4" parent="." unique_id=1079788974 instance=ExtResource("4_twwgh")]
+position = Vector2(-793, -142)
+scale = Vector2(0.68, 1)
+
+[node name="dirt 3" parent="." unique_id=1886911837 instance=ExtResource("4_twwgh")]
+position = Vector2(827, -800)
+
+[node name="dirt 2" parent="." unique_id=645014378 instance=ExtResource("4_twwgh")]
+position = Vector2(876, -800)
+
+[node name="Dirt 1" parent="." unique_id=255113325 instance=ExtResource("4_twwgh")]
+position = Vector2(918, -800)
+
+[node name="other cactus" parent="." unique_id=392433054 instance=ExtResource("4_twwgh")]
+position = Vector2(961, -800)
+
+[node name="dirt 13" parent="." unique_id=2080032567 instance=ExtResource("4_twwgh")]
+position = Vector2(743, 67)
+
+[node name="dirt 14" parent="." unique_id=1635564164 instance=ExtResource("4_twwgh")]
+position = Vector2(914, -80)
+
+[node name="dirt 15" parent="." unique_id=73386128 instance=ExtResource("4_twwgh")]
+position = Vector2(736, -142)
+
+[node name="dirt 16" parent="." unique_id=989543655 instance=ExtResource("4_twwgh")]
+position = Vector2(523, -160)
+
+[node name="dirt 17" parent="." unique_id=626608677 instance=ExtResource("4_twwgh")]
+position = Vector2(-784, -444)
+
+[node name="dirt 18" parent="." unique_id=383542403 instance=ExtResource("4_twwgh")]
+position = Vector2(-518, -421)
+scale = Vector2(0.36, 1)
+
+[node name="dirt 19" parent="." unique_id=18317497 instance=ExtResource("4_twwgh")]
+position = Vector2(51, 209)
+
+[node name="StaticBody2D5" type="StaticBody2D" parent="." unique_id=1938752105]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5" unique_id=219093792]
+position = Vector2(151, 0)
+shape = SubResource("SegmentShape2D_rj586")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D5" unique_id=1752255828]
+position = Vector2(215, -16)
+shape = SubResource("SegmentShape2D_4d7sh")
+
+[node name="DirtHalf" type="Sprite2D" parent="." unique_id=941608207]
+position = Vector2(-848.50006, 299.5)
+scale = Vector2(4.3000016, 0.39047614)
+texture = ExtResource("5_yfi2v")
+
+[node name="DirtSlopeTopRight" type="Sprite2D" parent="." unique_id=1577049741]
+position = Vector2(-753.5, 78.50001)
+scale = Vector2(1.557143, 3.8571427)
+texture = ExtResource("6_hi8qw")
+
+[node name="dirt 20" parent="." unique_id=465193260 instance=ExtResource("4_twwgh")]
+position = Vector2(-277, -379)
+
+[node name="dirt 21" parent="." unique_id=1757368745 instance=ExtResource("4_twwgh")]
+position = Vector2(-143, -495.00003)
+scale = Vector2(0.24000216, 1.4399999)
+
+[node name="dirt 22" parent="." unique_id=903843597 instance=ExtResource("4_twwgh")]
+position = Vector2(18, -430)
+scale = Vector2(0.6000012, 1)
+
+[node name="dirt 23" parent="." unique_id=1405346180 instance=ExtResource("4_twwgh")]
+position = Vector2(228, -440)
+scale = Vector2(0.5550556, 0.77350754)
+
+[node name="dirt 24" parent="." unique_id=916402789 instance=ExtResource("4_twwgh")]
+position = Vector2(431, -379)
+scale = Vector2(0.26935187, 1)
+
+[node name="dirt 25" parent="." unique_id=549405145 instance=ExtResource("4_twwgh")]
+position = Vector2(614, -377)
+scale = Vector2(0.26935187, 1)
+
+[node name="dirt 26" parent="." unique_id=1849307266 instance=ExtResource("4_twwgh")]
+position = Vector2(-547.99994, -125)
+scale = Vector2(0.68, 1)
+
+[node name="dirt 27" parent="." unique_id=1383747345 instance=ExtResource("4_twwgh")]
+position = Vector2(840.00006, -467.00003)
+scale = Vector2(0.5550556, 0.77350754)
+
+[node name="dirt 28" parent="." unique_id=243092498 instance=ExtResource("4_twwgh")]
+position = Vector2(699.99994, -577)
+scale = Vector2(0.26935187, 1)
+
+[node name="dirt 29" parent="." unique_id=1455197563 instance=ExtResource("4_twwgh")]
+position = Vector2(534, -644)
+scale = Vector2(0.26935187, 1)
+
+[node name="dirt 30" parent="." unique_id=1009815381 instance=ExtResource("4_twwgh")]
+position = Vector2(231, -650)
+scale = Vector2(0.24000216, 1.4399999)
+
+[node name="dirt 31" parent="." unique_id=1889545051 instance=ExtResource("4_twwgh")]
+position = Vector2(-124, -594)
+
+[node name="dirt 32" parent="." unique_id=1091265048 instance=ExtResource("4_twwgh")]
+position = Vector2(-162, -594)
+
+[node name="dirt 33" parent="." unique_id=1608264431 instance=ExtResource("4_twwgh")]
+position = Vector2(-397, -614)
+scale = Vector2(0.40000045, 1)
+
+[node name="dirt 34" parent="." unique_id=1837682082 instance=ExtResource("4_twwgh")]
+position = Vector2(-594, -628)
+scale = Vector2(0.05782636, 0.25298464)
+
+[node name="dirt 35" parent="." unique_id=11501520 instance=ExtResource("4_twwgh")]
+position = Vector2(-910, -693)
+
+[node name="dirt 36" parent="." unique_id=1505813946 instance=ExtResource("4_twwgh")]
+position = Vector2(-910, -801.99994)
+
+[node name="dirt 37" parent="." unique_id=1556363475 instance=ExtResource("4_twwgh")]
+position = Vector2(-518.00006, -802.00006)
+scale = Vector2(14.698447, 1)
+
+[node name="MudHalf2" type="Sprite2D" parent="." unique_id=534607425]
+position = Vector2(-962, -693)
+scale = Vector2(0.88571393, 0.3999998)
+texture = ExtResource("7_wtc2d")
+
+[node name="MudHalf3" type="Sprite2D" parent="." unique_id=1507841470]
+position = Vector2(593, 80.00001)
+scale = Vector2(0.71428573, 0.5142858)
+texture = ExtResource("7_wtc2d")
+
+[node name="dirt 38" parent="." unique_id=2050337477 instance=ExtResource("4_twwgh")]
+position = Vector2(323, -801)
+scale = Vector2(14.639998, 1)
+
+[node name="dirt 39" parent="." unique_id=1281935223 instance=ExtResource("4_twwgh")]
+position = Vector2(-762, -658)
+scale = Vector2(0.05782636, 0.25298464)
+
+[node name="dirt 9" parent="." unique_id=1916969523 instance=ExtResource("4_twwgh")]
+position = Vector2(780, -800)
+
+[node name="dirt 40" parent="." unique_id=158959405 instance=ExtResource("4_twwgh")]
+position = Vector2(728, -801)
+
+[node name="GrassHalf" type="Sprite2D" parent="." unique_id=1822979200]
+position = Vector2(837, -801)
+scale = Vector2(4.3000007, 0.4095237)
+texture = ExtResource("8_7gfgd")
+
+[node name="StaticBody2D6" type="StaticBody2D" parent="." unique_id=1000621248]
+position = Vector2(970, -847)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D6" unique_id=645002153]
+position = Vector2(-2, 8)
+shape = SubResource("CapsuleShape2D_q6r6c")
+
+[node name="Cactus" type="Sprite2D" parent="StaticBody2D6" unique_id=87956701]
+position = Vector2(0, 11)
+texture = ExtResource("9_pxbgr")
+flip_h = true
+
+[node name="dirt 41" parent="." unique_id=1478136807 instance=ExtResource("4_twwgh")]
+position = Vector2(374, -628)
+scale = Vector2(0.26935187, 1)
+
+[node name="dirt 42" parent="." unique_id=726896626 instance=ExtResource("4_twwgh")]
+position = Vector2(61, -631)
+scale = Vector2(0.26935187, 1)
+
+[node name="MudHalf" type="Sprite2D" parent="." unique_id=1807931639]
+position = Vector2(-97, -801.50006)
+scale = Vector2(1.5428572, 0.3904757)
+texture = ExtResource("7_wtc2d")
+
+[node name="dirt 43" parent="." unique_id=1020008216 instance=ExtResource("4_twwgh")]
+position = Vector2(-953.99994, -293)
+scale = Vector2(0.05782636, 0.25298464)
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=2143185351]
+offset_left = -280.0
+offset_top = 138.0
+offset_right = -88.0
+offset_bottom = 213.0
+text = "Arrow keys to move,
+Spacebar to Jump!"
+
+[node name="TextEdit3" type="TextEdit" parent="." unique_id=1478042594]
+offset_left = 806.0
+offset_top = -37.0
+offset_right = 983.0
+offset_bottom = 87.0
+text = "Try to grab onto
+the edge of the 
+block!
+Grabs are automatic!"
+
+[node name="TextEdit4" type="TextEdit" parent="." unique_id=528353346]
+offset_left = 34.0
+offset_top = -305.0
+offset_right = 231.0
+offset_bottom = -235.0
+text = "Good luck making it to
+the end!"
+
+[node name="TextEdit5" type="TextEdit" parent="." unique_id=1909627532]
+offset_left = -861.0
+offset_top = -344.0
+offset_right = -635.0
+offset_bottom = -245.0
+text = "Try not to fall here, or else
+you might fall into 
+\"THE PIT\""
+
+[node name="TextEdit6" type="TextEdit" parent="." unique_id=1807774539]
+offset_left = -986.0
+offset_top = 151.0
+offset_right = -809.0
+offset_bottom = 215.0
+text = "Oh no! You fell into
+\"THE PIT\" D:"
+
+[node name="TextEdit7" type="TextEdit" parent="." unique_id=1086771660]
+offset_left = 506.0
+offset_top = 130.0
+offset_right = 680.0
+offset_bottom = 273.0
+text = "Mud blocks are 
+Fake blocks!
+They have a grey 
+Bottom, make sure
+to remember!"
+
+[node name="ArrowPngImage" type="Sprite2D" parent="." unique_id=941259588]
+position = Vector2(539, 112.99999)
+rotation = -3.768556
+scale = Vector2(-0.021028798, -0.040586922)
+texture = ExtResource("10_jhy6c")
+
+[node name="ArrowPngImage2" type="Sprite2D" parent="." unique_id=1050688782]
+position = Vector2(876.00006, -115.99998)
+rotation = -2.0836043
+scale = Vector2(-0.018813752, -0.030542837)
+texture = ExtResource("10_jhy6c")
